@@ -15,7 +15,7 @@ function App() {
           click me
         </md-filled-button>
 
-       <md-circular-progress value="0.75"></md-circular-progress>
+       <md-circular-progress value="0.95"></md-circular-progress>
        <md-circular-progress indeterminate></md-circular-progress>
 
       <md-linear-progress indeterminate></md-linear-progress><br/>
